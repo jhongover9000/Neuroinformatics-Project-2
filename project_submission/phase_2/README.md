@@ -1,9 +1,6 @@
-# Phase 2: Kinematic Decoding from Neural Activity
+# Project 2 Phase 2 — Pipeline Documentation
 
 ## Preface
-
-We assumed that we were supposed to be writing a final report two days after the submission and 
-didn't check all the instructions in the project brief, so here's the report in Markdown form.
 
 3 stages in the final pipeline:
   Stage 1: Self-supervised pretraining (MAE) on ALL neural data (train + test SBP)
